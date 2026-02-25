@@ -148,7 +148,10 @@ extern "C" {
     #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mxRealloc_800")]
     pub fn mxRealloc(ptr: *mut ::core::ffi::c_void, size: usize) -> *mut ::core::ffi::c_void;
     #[cfg_attr(feature = "octave", link_name = "\u{1}mxGetNumberOfDimensions")]
-    #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mxGetNumberOfDimensions_800")]
+    #[cfg_attr(
+        not(feature = "octave"),
+        link_name = "\u{1}mxGetNumberOfDimensions_800"
+    )]
     pub fn mxGetNumberOfDimensions(pa: *const mxArray) -> mwSize;
     #[cfg_attr(feature = "octave", link_name = "\u{1}mxGetDimensions")]
     #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mxGetDimensions_800")]
@@ -373,7 +376,10 @@ extern "C" {
         flag: mxComplexity::Type,
     ) -> *mut mxArray;
     #[cfg_attr(feature = "octave", link_name = "\u{1}mxCreateUninitNumericMatrix")]
-    #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mxCreateUninitNumericMatrix_800")]
+    #[cfg_attr(
+        not(feature = "octave"),
+        link_name = "\u{1}mxCreateUninitNumericMatrix_800"
+    )]
     pub fn mxCreateUninitNumericMatrix(
         m: usize,
         n: usize,
@@ -381,7 +387,10 @@ extern "C" {
         flag: mxComplexity::Type,
     ) -> *mut mxArray;
     #[cfg_attr(feature = "octave", link_name = "\u{1}mxCreateUninitNumericArray")]
-    #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mxCreateUninitNumericArray_800")]
+    #[cfg_attr(
+        not(feature = "octave"),
+        link_name = "\u{1}mxCreateUninitNumericArray_800"
+    )]
     pub fn mxCreateUninitNumericArray(
         ndim: usize,
         dims: *mut usize,
@@ -445,7 +454,10 @@ extern "C" {
         flag: mxComplexity::Type,
     ) -> *mut mxArray;
     #[cfg_attr(feature = "octave", link_name = "\u{1}mxCreateSparseLogicalMatrix")]
-    #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mxCreateSparseLogicalMatrix_800")]
+    #[cfg_attr(
+        not(feature = "octave"),
+        link_name = "\u{1}mxCreateSparseLogicalMatrix_800"
+    )]
     pub fn mxCreateSparseLogicalMatrix(m: mwSize, n: mwSize, nzmax: mwSize) -> *mut mxArray;
     #[cfg_attr(feature = "octave", link_name = "\u{1}mxGetNChars")]
     #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mxGetNChars_800")]
@@ -464,13 +476,19 @@ extern "C" {
     #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mxArrayToUTF8String_800")]
     pub fn mxArrayToUTF8String(pa: *const mxArray) -> *mut ::core::ffi::c_char;
     #[cfg_attr(feature = "octave", link_name = "\u{1}mxCreateStringFromNChars")]
-    #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mxCreateStringFromNChars_800")]
+    #[cfg_attr(
+        not(feature = "octave"),
+        link_name = "\u{1}mxCreateStringFromNChars_800"
+    )]
     pub fn mxCreateStringFromNChars(str_: *const ::core::ffi::c_char, n: mwSize) -> *mut mxArray;
     #[cfg_attr(feature = "octave", link_name = "\u{1}mxCreateString")]
     #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mxCreateString_800")]
     pub fn mxCreateString(str_: *const ::core::ffi::c_char) -> *mut mxArray;
     #[cfg_attr(feature = "octave", link_name = "\u{1}mxCreateCharMatrixFromStrings")]
-    #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mxCreateCharMatrixFromStrings_800")]
+    #[cfg_attr(
+        not(feature = "octave"),
+        link_name = "\u{1}mxCreateCharMatrixFromStrings_800"
+    )]
     pub fn mxCreateCharMatrixFromStrings(
         m: mwSize,
         str_: *mut *const ::core::ffi::c_char,
@@ -701,7 +719,10 @@ extern "C" {
     #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mexMakeArrayPersistent_800")]
     pub fn mexMakeArrayPersistent(pa: *mut mxArray);
     #[cfg_attr(feature = "octave", link_name = "\u{1}mexMakeMemoryPersistent")]
-    #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mexMakeMemoryPersistent_800")]
+    #[cfg_attr(
+        not(feature = "octave"),
+        link_name = "\u{1}mexMakeMemoryPersistent_800"
+    )]
     pub fn mexMakeMemoryPersistent(ptr: *mut ::core::ffi::c_void);
     #[cfg_attr(feature = "octave", link_name = "\u{1}mexCallMATLAB")]
     #[cfg_attr(not(feature = "octave"), link_name = "\u{1}mexCallMATLAB_800")]

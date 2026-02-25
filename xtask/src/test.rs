@@ -4,7 +4,6 @@ use anyhow::Ok;
 const TEST_EXAMPLES: &[&str] = &["array-product", "mex-call-matlab", "array-size"];
 
 pub fn test(_arguments: pico_args::Arguments) -> anyhow::Result<()> {
-
     // Make sure the most recent version gets run
     std::process::Command::new("cargo")
         .arg("clean")

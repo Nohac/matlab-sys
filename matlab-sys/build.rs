@@ -183,7 +183,9 @@ fn octave_home_lib_dirs(home: &str) -> Vec<String> {
         format!("{home}/lib/octave"),
         format!("{home}/mingw64/lib"),
     ] {
-        if std::path::Path::new(&candidate).exists() && !dirs.iter().any(|existing| existing == &candidate) {
+        if std::path::Path::new(&candidate).exists()
+            && !dirs.iter().any(|existing| existing == &candidate)
+        {
             dirs.push(candidate);
         }
     }

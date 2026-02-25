@@ -1,7 +1,5 @@
 //! This is not intended for general use!
 
-
-
 use std::{io::Write, path::PathBuf, str::FromStr};
 
 /// Function for generating the bindings for the mex API versions 700 and 800. They will be produced in the working directory with the naming scheme 'bindings_$version$.rs'.
@@ -163,7 +161,6 @@ fn replace_typedefs(
 
     Ok(s)
 }
-
 
 #[derive(Debug, Clone)]
 struct RemoveVersionParserCallback {

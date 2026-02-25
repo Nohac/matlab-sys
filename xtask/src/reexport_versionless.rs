@@ -6,7 +6,6 @@ use std::{
 
 use anyhow::{self, Context, Ok};
 
-
 // The command line arguments should be key-value pairs, with the api version as the key and the corresponding filepath as the value, e.g. '-API700=./bindings_700.rs or -API700 ./bindings_700.rs'
 pub fn reexport_versionless(mut arguments: pico_args::Arguments) -> anyhow::Result<()> {
     let mut version_files: Vec<(_, String)> = Vec::new();
